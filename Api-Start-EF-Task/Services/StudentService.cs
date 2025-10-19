@@ -1,5 +1,6 @@
 ﻿using Api_Start_EF_Task.Data;
 using Api_Start_EF_Task.DTOs.Student;
+using Api_Start_EF_Task.DTOs.Teacher;
 using Api_Start_EF_Task.Models;
 using Api_Start_EF_Task.Services.Interfaces;
 using Azure.Core;
@@ -77,6 +78,48 @@ namespace Api_Start_EF_Task.Services
             student.Adress = request.Adress;
             student.Age = request.Age;
             await _context.SaveChangesAsync();
+        }
+
+        public async Task<IEnumerable<Student>> Search(string search)
+        {
+            var students = await _context.Students.Where(t => t.FullName.Contains(search)).ToListAsync();
+            return students;
+        }
+
+        public async Task<IEnumerable<StudentUIDto>> SortAsync(string sort)
+        {
+            if (sort.Trim().ToLower() == "asc")
+            {
+                var students = await _context.Students.OrderBy(c => c.Age)
+                    .Select(c => new StudentUIDto
+                    {
+                        FullName = c.FullName,
+                        Age = c.Age,
+                        Adress = c.Adress,
+                        Email = c.Email
+                    }).ToListAsync();
+                return students;
+            }
+            if (sort.Trim().ToLower() == "desc")
+            {
+                var students = await _context.Students.OrderByDescending(c => c.Age)
+                   .Select(c => new StudentUIDto
+                   {
+                       FullName = c.FullName,
+                       Age = c.Age,
+                       Adress = c.Adress,
+                       Email = c.Email
+                   }).ToListAsync();
+                return students;
+            }
+            return  await _context.Students.OrderBy(c => c.Age)
+                    .Select(c => new StudentUIDto
+                    {
+                        FullName = c.FullName,
+                        Age = c.Age,
+                        Adress = c.Adress,
+                        Email = c.Email
+                    }).ToListAsync();
         }
     }
 }

@@ -1,6 +1,7 @@
 ﻿using Api_Start_EF_Task.Data;
 using Api_Start_EF_Task.DTOs.Student;
 using Api_Start_EF_Task.Models;
+using Api_Start_EF_Task.Services;
 using Api_Start_EF_Task.Services.Interfaces;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
@@ -38,6 +39,12 @@ namespace Api_Start_EF_Task.Controllers.Client
            var response = await _studentService.GetByIdAsync(id);
             if (response == null) return NotFound();
             return Ok(response);
+        }
+        [HttpGet]
+        public async Task<IActionResult> Sort([FromQuery] string sort)
+        {
+            var teachers = await _studentService.SortAsync(sort);
+            return Ok(teachers);
         }
     }
 }

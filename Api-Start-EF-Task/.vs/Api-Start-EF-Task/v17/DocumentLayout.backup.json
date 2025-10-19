@@ -3,20 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\PB104\\API\\Api-Start-EF-Task\\Api-Start-EF-Task\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{149B1750-88AF-4B2B-80BD-55159FC41939}|Api-Start-EF-Task.csproj|c:\\users\\user\\desktop\\pb104\\api\\api-start-ef-task\\api-start-ef-task\\controllers\\client\\educationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{149B1750-88AF-4B2B-80BD-55159FC41939}|Api-Start-EF-Task.csproj|solutionrelative:controllers\\client\\educationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{149B1750-88AF-4B2B-80BD-55159FC41939}|Api-Start-EF-Task.csproj|c:\\users\\user\\desktop\\pb104\\api\\api-start-ef-task\\api-start-ef-task\\controllers\\client\\teachercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{149B1750-88AF-4B2B-80BD-55159FC41939}|Api-Start-EF-Task.csproj|solutionrelative:controllers\\client\\teachercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{149B1750-88AF-4B2B-80BD-55159FC41939}|Api-Start-EF-Task.csproj|c:\\users\\user\\desktop\\pb104\\api\\api-start-ef-task\\api-start-ef-task\\controllers\\admin\\educationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{149B1750-88AF-4B2B-80BD-55159FC41939}|Api-Start-EF-Task.csproj|solutionrelative:controllers\\admin\\educationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{149B1750-88AF-4B2B-80BD-55159FC41939}|Api-Start-EF-Task.csproj|c:\\users\\user\\desktop\\pb104\\api\\api-start-ef-task\\api-start-ef-task\\services\\teacherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{149B1750-88AF-4B2B-80BD-55159FC41939}|Api-Start-EF-Task.csproj|solutionrelative:services\\teacherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{149B1750-88AF-4B2B-80BD-55159FC41939}|Api-Start-EF-Task.csproj|c:\\users\\user\\desktop\\pb104\\api\\api-start-ef-task\\api-start-ef-task\\services\\educationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{149B1750-88AF-4B2B-80BD-55159FC41939}|Api-Start-EF-Task.csproj|solutionrelative:services\\educationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{149B1750-88AF-4B2B-80BD-55159FC41939}|Api-Start-EF-Task.csproj|c:\\users\\user\\desktop\\pb104\\api\\api-start-ef-task\\api-start-ef-task\\services\\interfaces\\iteacherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{149B1750-88AF-4B2B-80BD-55159FC41939}|Api-Start-EF-Task.csproj|solutionrelative:services\\interfaces\\iteacherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{149B1750-88AF-4B2B-80BD-55159FC41939}|Api-Start-EF-Task.csproj|c:\\users\\user\\desktop\\pb104\\api\\api-start-ef-task\\api-start-ef-task\\services\\interfaces\\ieducationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{149B1750-88AF-4B2B-80BD-55159FC41939}|Api-Start-EF-Task.csproj|solutionrelative:services\\interfaces\\ieducationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{149B1750-88AF-4B2B-80BD-55159FC41939}|Api-Start-EF-Task.csproj|c:\\users\\user\\desktop\\pb104\\api\\api-start-ef-task\\api-start-ef-task\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{149B1750-88AF-4B2B-80BD-55159FC41939}|Api-Start-EF-Task.csproj|solutionrelative:services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{149B1750-88AF-4B2B-80BD-55159FC41939}|Api-Start-EF-Task.csproj|c:\\users\\user\\desktop\\pb104\\api\\api-start-ef-task\\api-start-ef-task\\services\\interfaces\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{149B1750-88AF-4B2B-80BD-55159FC41939}|Api-Start-EF-Task.csproj|solutionrelative:services\\interfaces\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{149B1750-88AF-4B2B-80BD-55159FC41939}|Api-Start-EF-Task.csproj|c:\\users\\user\\desktop\\pb104\\api\\api-start-ef-task\\api-start-ef-task\\controllers\\client\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{149B1750-88AF-4B2B-80BD-55159FC41939}|Api-Start-EF-Task.csproj|solutionrelative:controllers\\client\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,7 +34,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 323,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Bookmark",
@@ -38,54 +46,80 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "EducationController.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PB104\\API\\Api-Start-EF-Task\\Api-Start-EF-Task\\Controllers\\Client\\EducationController.cs",
-              "RelativeDocumentMoniker": "Controllers\\Client\\EducationController.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\PB104\\API\\Api-Start-EF-Task\\Api-Start-EF-Task\\Controllers\\Client\\EducationController.cs",
-              "RelativeToolTip": "Controllers\\Client\\EducationController.cs",
-              "ViewState": "AgIAABcAAAAAAAAAAAAwwCQAAAAJAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "ITeacherService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PB104\\API\\Api-Start-EF-Task\\Api-Start-EF-Task\\Services\\Interfaces\\ITeacherService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\ITeacherService.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\PB104\\API\\Api-Start-EF-Task\\Api-Start-EF-Task\\Services\\Interfaces\\ITeacherService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\ITeacherService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-19T14:22:08.638Z",
+              "WhenOpened": "2025-10-19T22:14:10.124Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "EducationController.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PB104\\API\\Api-Start-EF-Task\\Api-Start-EF-Task\\Controllers\\Admin\\EducationController.cs",
-              "RelativeDocumentMoniker": "Controllers\\Admin\\EducationController.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\PB104\\API\\Api-Start-EF-Task\\Api-Start-EF-Task\\Controllers\\Admin\\EducationController.cs",
-              "RelativeToolTip": "Controllers\\Admin\\EducationController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAANAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "IStudentService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PB104\\API\\Api-Start-EF-Task\\Api-Start-EF-Task\\Services\\Interfaces\\IStudentService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IStudentService.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\PB104\\API\\Api-Start-EF-Task\\Api-Start-EF-Task\\Services\\Interfaces\\IStudentService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IStudentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA/AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-19T14:05:34.189Z",
+              "WhenOpened": "2025-10-19T22:13:03.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PB104\\API\\Api-Start-EF-Task\\Api-Start-EF-Task\\Controllers\\Client\\StudentController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Client\\StudentController.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\PB104\\API\\Api-Start-EF-Task\\Api-Start-EF-Task\\Controllers\\Client\\StudentController.cs",
+              "RelativeToolTip": "Controllers\\Client\\StudentController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAowC8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T22:12:37.716Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "IEducationService.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PB104\\API\\Api-Start-EF-Task\\Api-Start-EF-Task\\Services\\Interfaces\\IEducationService.cs",
-              "RelativeDocumentMoniker": "Services\\Interfaces\\IEducationService.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\PB104\\API\\Api-Start-EF-Task\\Api-Start-EF-Task\\Services\\Interfaces\\IEducationService.cs",
-              "RelativeToolTip": "Services\\Interfaces\\IEducationService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA5AAAAAAAAAA==",
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PB104\\API\\Api-Start-EF-Task\\Api-Start-EF-Task\\Services\\StudentService.cs",
+              "RelativeDocumentMoniker": "Services\\StudentService.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\PB104\\API\\Api-Start-EF-Task\\Api-Start-EF-Task\\Services\\StudentService.cs",
+              "RelativeToolTip": "Services\\StudentService.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAA7wFUAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-19T14:01:35.821Z",
+              "WhenOpened": "2025-10-19T22:09:39.646Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "EducationService.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PB104\\API\\Api-Start-EF-Task\\Api-Start-EF-Task\\Services\\EducationService.cs",
-              "RelativeDocumentMoniker": "Services\\EducationService.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\PB104\\API\\Api-Start-EF-Task\\Api-Start-EF-Task\\Services\\EducationService.cs",
-              "RelativeToolTip": "Services\\EducationService.cs",
-              "ViewState": "AgIAADQAAAAAAAAAAAAcwEQAAAAJAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "TeacherService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PB104\\API\\Api-Start-EF-Task\\Api-Start-EF-Task\\Services\\TeacherService.cs",
+              "RelativeDocumentMoniker": "Services\\TeacherService.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\PB104\\API\\Api-Start-EF-Task\\Api-Start-EF-Task\\Services\\TeacherService.cs",
+              "RelativeToolTip": "Services\\TeacherService.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAqwF0AAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-19T13:46:07.028Z",
+              "WhenOpened": "2025-10-19T21:32:25.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TeacherController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PB104\\API\\Api-Start-EF-Task\\Api-Start-EF-Task\\Controllers\\Client\\TeacherController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Client\\TeacherController.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\PB104\\API\\Api-Start-EF-Task\\Api-Start-EF-Task\\Controllers\\Client\\TeacherController.cs",
+              "RelativeToolTip": "Controllers\\Client\\TeacherController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAwwDEAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T21:31:43.214Z",
               "EditorCaption": ""
             }
           ]

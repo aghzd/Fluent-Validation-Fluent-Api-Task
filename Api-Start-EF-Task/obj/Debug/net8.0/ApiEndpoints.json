@@ -79,6 +79,43 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "Api_Start_EF_Task.Controllers.Admin.EducationController",
+    "Method": "Delete",
+    "RelativePath": "api/admin/Education/Delete/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Api_Start_EF_Task.Controllers.Admin.EducationController",
+    "Method": "Edit",
+    "RelativePath": "api/admin/Education/Edit/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "Api_Start_EF_Task.DTOs.Education.EducationEditDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "Api_Start_EF_Task.Controllers.Admin.StudentController",
     "Method": "Create",
     "RelativePath": "api/admin/Student/Create",
@@ -158,6 +195,43 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "Api_Start_EF_Task.Controllers.Admin.TeacherController",
+    "Method": "Delete",
+    "RelativePath": "api/admin/Teacher/Delete/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Api_Start_EF_Task.Controllers.Admin.TeacherController",
+    "Method": "Edit",
+    "RelativePath": "api/admin/Teacher/Edit/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "Api_Start_EF_Task.DTOs.Teacher.TeacherEditDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "Api_Start_EF_Task.Controllers.Client.BookController",
     "Method": "GetAll",
     "RelativePath": "api/Book/GetAll",
@@ -210,6 +284,38 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "Api_Start_EF_Task.Controllers.Client.EducationController",
+    "Method": "GetById",
+    "RelativePath": "api/Education/GetById",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Api_Start_EF_Task.Controllers.Client.EducationController",
+    "Method": "Search",
+    "RelativePath": "api/Education/Search",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "search",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "Api_Start_EF_Task.Controllers.Client.StudentController",
     "Method": "GetAll",
     "RelativePath": "api/Student/GetAll",
@@ -252,6 +358,38 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "Api_Start_EF_Task.Controllers.Client.StudentController",
+    "Method": "Sort",
+    "RelativePath": "api/Student/Sort",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "sort",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Api_Start_EF_Task.Controllers.Client.TeacherController",
+    "Method": "Filter",
+    "RelativePath": "api/Teacher/Filter",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "filter",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "Api_Start_EF_Task.Controllers.Client.TeacherController",
     "Method": "GetAll",
     "RelativePath": "api/Teacher/GetAll",
@@ -259,6 +397,54 @@
     "IsController": true,
     "Order": 0,
     "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Api_Start_EF_Task.Controllers.Client.TeacherController",
+    "Method": "GetById",
+    "RelativePath": "api/Teacher/GetById",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Api_Start_EF_Task.Controllers.Client.TeacherController",
+    "Method": "Search",
+    "RelativePath": "api/Teacher/Search",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "search",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Api_Start_EF_Task.Controllers.Client.TeacherController",
+    "Method": "Sort",
+    "RelativePath": "api/Teacher/Sort",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "sort",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
     "ReturnTypes": []
   }
 ]
