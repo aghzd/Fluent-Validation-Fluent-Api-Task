@@ -25,6 +25,22 @@ namespace Api_Start_EF_Task.Services
             await _context.SaveChangesAsync();
         }
 
+        public async Task DeleteAsync(int id)
+        {
+            var education = await _context.Educations.FindAsync(id);
+            if (education == null) throw new NotFoundException("Education not found");
+            _context.Educations.Remove(education);
+            await _context.SaveChangesAsync();
+        }
+
+        public async Task EditAsync(int id, EducationEditDto request)
+        {
+            var education = await _context.Educations.FindAsync(id);
+            if (education == null) throw new NotFoundException("Education not found");
+            education.Name = request.Name;
+            await _context.SaveChangesAsync();
+        }
+
         public async Task<IEnumerable<EducationDto>> GetAllAsync()
         {
             var educations = await _context.Educations.Include(e=>e.Teachers).Select(e => new EducationDto
@@ -50,6 +66,11 @@ namespace Api_Start_EF_Task.Services
                 Id = education.Id,
                 Name = education.Name
             };
+        }
+
+        public async Task<IEnumerable<Education>> Search(string search)
+        {
+            return await _context.Educations.Where(e => e.Name.Contains(search)).ToListAsync();
         }
     }
 }

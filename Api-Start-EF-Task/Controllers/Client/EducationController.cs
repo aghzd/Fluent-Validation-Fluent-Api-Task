@@ -19,5 +19,24 @@ namespace Api_Start_EF_Task.Controllers.Client
             var educations = await _educationService.GetAllAsync();
             return Ok(educations);
         }
+        [HttpGet]
+        public async Task<IActionResult> GetById([FromQuery] int id)
+        {
+            try
+            {
+                var education = await _educationService.GetByIdAsync(id);
+                return Ok(education);
+            }
+            catch(Exception ex)
+            {
+                return NotFound(ex.Message);
+            }
+        }
+        [HttpGet]
+        public async Task<IActionResult> Search([FromQuery] string search)
+        {
+            var educations = await _educationService.Search(search);
+            return Ok(educations);
+        }
     }
 }   
